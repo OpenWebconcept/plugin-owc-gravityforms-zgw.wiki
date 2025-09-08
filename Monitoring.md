@@ -1,6 +1,8 @@
 [WIP] This feature has not been released yet.
 
-## Permissions
+## Capabilities
+
+The transactions can be viewed by granting the following capabilities.
 
 ```sh
 wp cap add <role> edit_owc_zgw_transaction
@@ -17,4 +19,14 @@ wp cap add <role> delete_others_owc_zgw_transactions
 wp cap add <role> edit_private_owc_zgw_transactions
 wp cap add <role> edit_published_owc_zgw_transactions
 wp cap add <role> create_owc_zgw_transactions
+```
+
+## Mailer
+
+You can opt-in to receiving status emails for any unsuccessful transactions every 24 hours.
+
+```php
+add_filter('owc_zgw_transaction_report_email', function($email) {
+    return 'recipient@example.com';
+});
 ```
