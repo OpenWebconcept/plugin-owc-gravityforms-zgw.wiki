@@ -37,7 +37,7 @@ If you wish you can trigger the mail manually via the WP-CLI:
 wp cron event run owc_zgw_transaction_report
 ```
 
-# Cleaner
+## Cleaner
 
 By default transactions are deleted 30 days after they were made. You can change this value by using the following filter:
 
