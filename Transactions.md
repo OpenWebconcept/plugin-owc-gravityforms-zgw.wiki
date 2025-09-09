@@ -28,7 +28,7 @@ wp cap add <role> create_owc_zgw_transactions
 You can opt-in to receiving status emails for any unsuccessful transactions in the last 24 hours.
 
 ```php
-add_filter('owc_zgw_transaction_report_email', function() {
+add_filter('owc_zgw_transaction_report_to_email', function() {
     return 'recipient@example.com';
 });
 ```
