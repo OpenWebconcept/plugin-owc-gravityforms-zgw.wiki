@@ -44,7 +44,7 @@ wp cron event run owc_zgw_transaction_report
 By default transactions are deleted 30 days after they were made. You can change this value by using the following filter:
 
 ```php
-add_filter( 'owc_zgw_clean_old_transactions_days', function() {
+add_filter( 'owc_zgw_clean_transactions_after_days', function() {
     return 30;
 });
 ```
