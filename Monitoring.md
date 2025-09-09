@@ -26,7 +26,7 @@ wp cap add <role> create_owc_zgw_transactions
 You can opt-in to receiving status emails for any unsuccessful transactions in the last 24 hours.
 
 ```php
-add_filter('owc_zgw_transaction_report_email', function($email) {
+add_filter('owc_zgw_transaction_report_email', function() {
     return 'recipient@example.com';
 });
 ```
@@ -35,4 +35,21 @@ If you wish you can trigger the mail manually via the WP-CLI:
 
 ```sh
 wp cron event run owc_zgw_transaction_report
+```
+
+# Cleaner
+
+By default transactions are deleted 30 days after they were made. You can change this value by using the following filter:
+
+```php
+add_filter( 'owc_zgw_clean_old_transactions_days', function() {
+    return 30;
+});
+```
+
+
+If you wish you can trigger the cleanup manually via the WP-CLI:
+
+```sh
+wp cron event run owc_zgw_transaction_cleaner
 ```
