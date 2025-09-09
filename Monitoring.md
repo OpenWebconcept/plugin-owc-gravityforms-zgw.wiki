@@ -30,3 +30,9 @@ add_filter('owc_zgw_transaction_report_email', function($email) {
     return 'recipient@example.com';
 });
 ```
+
+If you wish you can trigger the mail manually via the WP-CLI:
+
+```sh
+wp cron event run owc_zgw_transaction_report
+```
