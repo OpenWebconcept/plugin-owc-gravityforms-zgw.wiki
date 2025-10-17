@@ -1,5 +1,3 @@
-[WIP] This feature has not been released yet.
-
 This plugins tracks transactions between GravityForms and Zaaksysteem, the WordPress admin contains a hidden page where you can view those transactions.
 
 ## Capabilities
