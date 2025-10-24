@@ -1,4 +1,4 @@
-## Change the maximum number of log files
+## Logfile rotation
 
 Use the following filter to alter the rotating file handler's max files setting:
 
