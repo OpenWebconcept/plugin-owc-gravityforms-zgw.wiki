@@ -6,9 +6,9 @@ This section allows us to configure the general settings which apply to all our 
 ### 1.1 Organization
 
 > [!IMPORTANT]  
-> A RSIN number is required for creating a zaak.
+> A RSIN number is required for Zaak creation requests.
 
-Make sure to fill this out correctly as it is used in all zaak creation requests.
+![General settings example](https://github.com/OpenWebconcept/plugin-owc-gravityforms-zgw/blob/main/data/general-addon-settings.png)
 
 ### 1.2 Logging
 
@@ -18,7 +18,6 @@ Enable logging to keep track of errors during communication with the ZGW supplie
 - A rotating file handler keeps up to 7 log files by default, deleting the oldest as needed
 - You can alter the [log rotation with a filter](https://github.com/OpenWebconcept/plugin-owc-gravityforms-zgw/wiki/Hooks#logfile-rotation)
 
-![General settings example](https://github.com/OpenWebconcept/plugin-owc-gravityforms-zgw/blob/main/data/general-addon-settings.png)
 
 ## 2. Form Settings
 
