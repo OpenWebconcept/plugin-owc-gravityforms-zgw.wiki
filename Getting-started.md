@@ -75,6 +75,7 @@ You can also include form values in the description by using the format `[field_
 After a successful form submission, a PDF is generated using the Gravity PDF plugin.
 This PDF contains the full submission and is automatically uploaded and attached to the corresponding zaak in the ZGW register.
 
-> ⚠️ For this to work, you must configure an "Information Object Type" in the form settings.
+> [!IMPORTANT]  
+> For this to work, you must configure an "Information Object Type" in the form settings.
 
 ![Gravity PDF settings example](https://github.com/OpenWebconcept/plugin-owc-gravityforms-zgw/blob/main/data/submission-pdf-addon-settings.png)
