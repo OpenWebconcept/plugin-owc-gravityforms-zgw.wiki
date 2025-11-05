@@ -14,7 +14,7 @@ This section allows us to configure the general settings which apply to all our 
 
 Enable logging to keep track of errors during communication with the ZGW supplier(s).
 
-- Logs are written daily to `owc-zgw-log{-date}.json` in the plugin root directory
+- Logs are written daily to `owc-zgw-log{-date}.json` in the WordPress webroot directory
 - A rotating file handler keeps up to 7 log files by default, deleting the oldest as needed
 - You can alter the [log rotation with a filter](https://github.com/OpenWebconcept/plugin-owc-gravityforms-zgw/wiki/Hooks#logfile-rotation)
 
