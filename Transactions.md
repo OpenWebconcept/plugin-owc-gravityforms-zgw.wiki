@@ -23,13 +23,7 @@ wp cap add <role> create_owc_zgw_transactions
 
 ## Mailer
 
-You can opt-in to receiving status emails for any unsuccessful transactions in the last 24 hours.
-
-```php
-add_filter('owc_zgw_transaction_report_recipient_email', function() {
-    return 'recipient@example.com';
-});
-```
+You can opt in to receive status emails for any unsuccessful transactions from the past 24 hours by configuring an email address on the settings page at '/wp-admin/options-general.php?page=owc-gf-zgw'.
 
 If you wish you can trigger the mail manually via the WP-CLI:
 
