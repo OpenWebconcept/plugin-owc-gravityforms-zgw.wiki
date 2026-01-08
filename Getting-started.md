@@ -22,18 +22,18 @@ Enable logging to keep track of errors during communication with the ZGW supplie
 ## 2. Form Settings
 
 Visit the form settings page on one of your forms and scroll down to find a section titled "Zaaksysteem".
-This section is used to connect a form with a particular zaaksysteem.
+This section is used to connect a form with a particular "Zaaksysteem".
 
 ### 2.1 Step-by-step Configuration
 
 1. Select a supplier: (e.g., Decos).
 2. Choose how to configure supplier-specific settings:
    - Option A: Dynamically
-     - Select a Zaak type
-     - Select an Information Object Type related to the chosen Zaak type. (used for the submission PDF)
+     - Select a "Zaaktype"
+     - Select an "Informatieobjecttype" related to the chosen "Zaaktype". (used for the submission PDF)
    - Option B: Manually
-     - Enter the Zaak Type URL from the supplier’s catalog
-     - Enter the Information Object Type URL from the same catalog (used for the submission PDF)
+     - Enter the "Zaaktype" URL from the supplier’s catalog
+     - Enter the "Informatieobjecttype" URL from the same catalog (used for the submission PDF)
 
 ✅ Once this configuration is complete, you can begin mapping form fields to ZGW fields via each field’s settings.
 
@@ -41,13 +41,13 @@ This section is used to connect a form with a particular zaaksysteem.
 
 ## 3. Configure a Form
 
-Each form field needs to be mapped to a ZGW field.
+Form field must be mapped to a ZGW field in order to be included in a “Zaak”.
 
 ### 3.1 Regular Fields (e.g., text, date)
 
 Use the dropdown labeled "Zaaksysteem mapping" in the field settings to map the form field to a ZGW property.
 
-- These fields are used to create the zaak and set zaak "eigenschappen" (case properties).
+- These fields are used to create the zaak and set "zaakeigenschappen" (case properties).
 - At minimum, you must map one field to the ZGW field "omschrijving" (description).
 - Other required fields will be auto-filled from plugin general and specific form settings.
 
@@ -75,6 +75,6 @@ After a successful form submission, a PDF is generated using the Gravity PDF plu
 This PDF contains the full submission and is automatically uploaded and attached to the corresponding zaak in the ZGW register.
 
 > [!IMPORTANT]  
-> For this to work, you must configure an "Information Object Type" in the form settings.
+> For this to work, you must configure an "Informatieobjecttype" in the form settings and also configure a PDF, as shown in the image below.
 
 ![Gravity PDF settings example](https://github.com/OpenWebconcept/plugin-owc-gravityforms-zgw/blob/main/data/submission-pdf-addon-settings.png)
