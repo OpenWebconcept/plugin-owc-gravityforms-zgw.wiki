@@ -30,10 +30,10 @@ The zaaktypen and informatieobjecttypen shown in a form's "Zaaksysteem" settings
 
 - A WP-Cron job runs daily at 04:00 to refresh the cache before anyone needs it.
 - Use the **Zaaktypen en informatieobjecttypen opnieuw ophalen** button on the settings page to clear the cache manually, forcing a fresh fetch on next use.
-- By default, only administrators (`manage_options`) can see and use this button. Filter `owc_gf_zgw_form_settings_cache_capability` to additionally expose it to users with a different capability — those users only see this cache section, not the rest of the settings page:
+- By default, only administrators (`manage_options`) can see and use this button. Filter `owcgfzgw::form_settings/cache_capability` to additionally expose it to users with a different capability — those users only see this cache section, not the rest of the settings page:
 
   ```php
-  add_filter( 'owc_gf_zgw_form_settings_cache_capability', function ( string $capability ): string {
+  add_filter( 'owcgfzgw::form_settings/cache_capability', function ( string $capability ): string {
       return 'my_custom_capability';
   } );
   ```
