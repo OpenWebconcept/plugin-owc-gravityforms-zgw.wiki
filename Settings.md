@@ -24,6 +24,15 @@ Some ZGW suppliers need a moment after a zaak is created before its related reso
 - **Request timeout (seconden)** — A custom request timeout in seconds (15–60) for the ZGW API client, used instead of the client's default timeout.
 - **Pas aangepaste timeout toe op leverancier(s)** — The supplier(s) the custom timeout should apply to. Useful for suppliers whose API is known to respond slowly.
 
+### Bestandsnamen van uploads (Upload file names)
+
+By default, an uploaded file is stored in the zaaksysteem under its original file name, prefixed with a unique ID (e.g. `6721f0a3b1c2d_paspoort.pdf`). This setting names each upload after its document type ("informatieobjecttype") instead, so files in the zaak are named consistently.
+
+- **Documenttype als bestandsnaam** — When enabled, each upload is named after the description ("omschrijving") of its linked document type, e.g. `bijlage.pdf`.
+  - When a form contains multiple uploads with the same document type, a sequence number is added, e.g. `bijlage_1.pdf` and `bijlage_2.pdf`.
+  - The original file name is stored as the document's description ("beschrijving"), so the zaak still shows which file was uploaded, unless the upload field has its own description configured. Percent-encoded characters (e.g. `%20`) are decoded, and the invisible soft hyphens macOS adds to Dutch screenshot names ("Schermafbeelding") are removed.
+  - The document type name is taken from the cached zaaktypen and informatieobjecttypen (see below). The ZGW API is only called when the cache doesn't have it. If the name still can't be retrieved, the original file name is used.
+
 ### Zaaktypen en informatieobjecttypen cache (Zaaktypen and informatieobjecttypen cache)
 
 The zaaktypen and informatieobjecttypen shown in a form's "Zaaksysteem" settings tab are fetched from the configured ZGW supplier(s) and cached for 24 hours, so opening the form settings doesn't have to wait on the ZGW API.
